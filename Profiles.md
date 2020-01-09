@@ -12,4 +12,4 @@ A Profile would store the following:
 
 # Interface
 
-The Profile should be switchable from a drop-down box at the top of the Settings panel.
+The Profile should be switchable from a drop-down box at the top of the Settings panel. The current Profile name should be displayed at the top of the interface; clicking it should jump to Settings.
