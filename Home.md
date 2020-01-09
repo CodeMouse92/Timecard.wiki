@@ -5,7 +5,7 @@ See the individual feature pages for more.
 # Planned Features
 
 * [Interface Improvements](Interface)
-* [Multiple Timers](Multiple-Timers)
+* [Timers](Timers)
 * [Alerts: Reminders and Alarms](Alerts)
 * [Pomodoro Tools](Pomodoro)
 * [User Profiles](Profiles)
