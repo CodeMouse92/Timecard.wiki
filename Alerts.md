@@ -2,6 +2,8 @@
 
 **Alerts** can be used for reminders or alarms. They'll be leveraged by the later Pomodoro features.
 
+Some of these will be pre-defined in Timecard, and can only be enabled/disabled, but not deleted. Users may define additional alerts, which can be added and removed at will.
+
 An Alert consists of the following components:
 
 ## Enable/Disable
