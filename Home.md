@@ -10,3 +10,4 @@ See the individual feature pages for more.
 * [Pomodoro Tools](Pomodoro)
 * [User Profiles](Profiles)
 * [Activities](Activities)
+* [Crazy Ideas](Crazy-Ideas)
