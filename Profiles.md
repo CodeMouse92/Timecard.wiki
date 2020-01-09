@@ -7,7 +7,7 @@ This would almost certainly replace the current settings file (`.timecardrc`).
 A Profile would store the following:
 
 * Settings, including which log file is in use.
-* Saved [Activities](Activity).
+* Saved [Activities](Activities).
 * User-defined [Alerts](Alerts).
 
 # Interface
