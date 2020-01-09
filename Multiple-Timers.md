@@ -7,11 +7,20 @@ Timecard needs to be able to maintain multiple separate timers. This will be cri
 
 A Timer object will need to be defined, such that multiple timers may exist simultaneously. The program should be able to switch which is viewed at any given time.
 
+A Timer object should have the following properties:
+
+* Timestamp (of start)
+* Activity
+* Duration
+* Pause Duration
+* Alert-Enabled
+
 # Interface Changes
 
 * Switcher: A drop-down box should display the status of all active timers and their corresponding activities.
 * Tray Icon: Should display all active timers, with separate control for each.
 * A second, smaller time display should show how long a timer has been paused for.
+* Once [Alerts](Alerts) have been implemented, it should be possible to toggle whether Alerts "notice" a timer using a toggle button.
 
 # Paused Time
 
