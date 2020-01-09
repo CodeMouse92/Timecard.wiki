@@ -10,11 +10,17 @@ When Pomodoro is active, the current activity will track how many Pomodoros have
 
 However, for purposes of sanity in file storage, this data will *not* be stored in the log files.
 
+# Pomodoro View
+
+The Pomodoro View shows status and prompts the appropriate actions for using the technique. This will be the default view while a Timer is running, although the Log View will still be accessible as a secondary.
+
+While running, the time left on the current Pomodoro will be displayed.
+
 # Pomodoro Reminder
 
 A 25-minute Reminder will be built in. This reminder automatically pauses the timer on the current Activity, shows a popup alert (with looping sound), and auto-focuses the window.
 
-A special Pomodoro view will be added, prompting the appropriate next step in the Pomodoro technique. To continue after a pause, the user may do any of the following:
+After each 25-minute interval, the Pomodoro pane will prompt the user to take the appropriate next step. To continue after an automatic pause, the user may do any of the following:
 
 * Answer the focus prompt.
 
