@@ -7,10 +7,10 @@ See the individual feature pages for more.
 The following must be completed in (mostly) the order shown, due to feature dependencies.
 
 * [Interface Improvements](Interface)
-* [Timers](Timers)
 * [Alerts: Reminders and Alarms](Alerts)
-* [User Profiles](Profiles)
 * [Activities](Activities)
+* [User Profiles](Profiles)
+* [Timers](Timers)
 * [Pomodoro Tools](Pomodoro)
 
 * [Crazy Ideas](Crazy-Ideas)
